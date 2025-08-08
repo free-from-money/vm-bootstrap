@@ -22,3 +22,6 @@ systemctl start docker
 systemctl enable docker
 systemctl enable fail2ban
 systemctl start fail2ban
+iptables -F
+systemctl stop firewalld
+systemctl disable firewalld
